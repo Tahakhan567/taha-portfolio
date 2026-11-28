@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us – Durable Furnitures</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav id="mainNav" class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2 text-decoration-none" href="index.html">
+      <div class="logo-icon"><i class="bi bi-house-heart-fill"></i></div>
+      <div>
+        <div class="brand-name">DURABLE</div>
+        <div class="brand-sub">Furnitures</div>
+      </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="brands.html" role="button" data-bs-toggle="dropdown">Brands</a>
+          <ul class="dropdown-menu brand-dropdown">
+            <li>
+              <a class="dropdown-item brand-item" href="./brand-durian.html">
+                <span class="brand-icon-wrap durian-icon">
+                  <i class="bi bi-gem"></i>
+                </span>
+                <span class="brand-item-info">
+                  <span class="brand-item-name">Durian</span>
+                  <span class="brand-item-tag">Luxury Furniture</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item brand-item" href="./brand-godrej.html">
+                <span class="brand-icon-wrap godrej-icon">
+                  <i class="bi bi-shield-fill-check"></i>
+                </span>
+                <span class="brand-item-info">
+                  <span class="brand-item-name">Godrej</span>
+                  <span class="brand-item-tag">Trusted Since 1897</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item brand-item" href="./brand-nilkamal.html">
+                <span class="brand-icon-wrap nilkamal-icon">
+                  <i class="bi bi-boxes"></i>
+                </span>
+                <span class="brand-item-info">
+                  <span class="brand-item-name">Nilkamal</span>
+                  <span class="brand-item-tag">Value for Money</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item brand-item" href="./brand-hometown.html">
+                <span class="brand-icon-wrap hometown-icon">
+                  <i class="bi bi-house-heart-fill"></i>
+                </span>
+                <span class="brand-item-info">
+                  <span class="brand-item-name">HomeTown</span>
+                  <span class="brand-item-tag">Home Essentials</span>
+                </span>
+              </a>
+            </li>
+            <li><hr class="dropdown-divider my-1" /></li>
+            <li>
+              <a class="dropdown-item brand-item all-brands-item" href="brands.html">
+                <span class="brand-icon-wrap all-icon">
+                  <i class="bi bi-grid-3x3-gap-fill"></i>
+                </span>
+                <span class="brand-item-info">
+                  <span class="brand-item-name">All Brands</span>
+                  <span class="brand-item-tag">View complete catalog</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="compare.html">Compare</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="contact.html" role="button" data-bs-toggle="dropdown">Contact</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="faq.html"><i class="bi bi-patch-question-fill me-2" style="color:#f59e0b"></i>FAQ</a></li>
+            <li><a class="dropdown-item" href="location.html"><i class="bi bi-geo-alt-fill me-2" style="color:#ef4444"></i>Locations</a></li>
+            <li><hr class="dropdown-divider" /></li>
+            <li><a class="dropdown-item" href="contact.html"><i class="bi bi-envelope-fill me-2" style="color:#3b82f6"></i>Contact Us</a></li>
+          </ul>
+        </li>
+        <li class="nav-item ms-2">
+          <button class="nav-link cart-nav-btn border-0" id="cartBtn">
+            <i class="bi bi-bag"></i> Cart
+            <span class="cart-badge" id="cartBadge">0</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero text-center">
+  <div class="container">
+    <nav aria-label="breadcrumb" class="mb-3"><ol class="breadcrumb justify-content-center"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active">About Us</li></ol></nav>
+    <h1>Our <span style="color:var(--accent)">Story</span></h1>
+    <p class="mt-2">25 years of crafting beautiful living spaces across Pakistan</p>
+  </div>
+</section>
+
+<!-- ABOUT MAIN -->
+<section class="section-pad">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5 reveal">
+        <div class="about-img-wrap">
+          <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=700&q=80" class="about-img" alt="Showroom" />
+          <div class="about-badge"><i class="bi bi-patch-check-fill d-block"></i>Since<br/>1999<br/>Trusted</div>
+        </div>
+      </div>
+      <div class="col-lg-7 reveal">
+        <p class="section-eyebrow">Who We Are</p>
+        <h2 class="section-title">Pakistan's Most Trusted Furniture Destination</h2>
+        <p class="section-text">Durable Furnitures was founded in 1999 with a simple vision — to bring premium, long-lasting furniture to every Pakistani home. Over 25 years, we have grown into a multi-brand destination that houses the best names in the industry.</p>
+        <p class="section-text">We partner exclusively with Durian, Godrej, Nilkamal, and HomeTown — four brands that share our commitment to craftsmanship, durability, and design excellence.</p>
+        <div class="d-flex flex-wrap gap-2 mt-3">
+          <span class="feature-pill"><i class="bi bi-shield-check"></i>Quality Guaranteed</span>
+          <span class="feature-pill"><i class="bi bi-truck"></i>Free Delivery</span>
+          <span class="feature-pill"><i class="bi bi-tools"></i>Free Installation</span>
+          <span class="feature-pill"><i class="bi bi-arrow-counterclockwise"></i>Easy Returns</span>
+          <span class="feature-pill"><i class="bi bi-headset"></i>24/7 Support</span>
+          <span class="feature-pill"><i class="bi bi-award"></i>EMI Available</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats-bar">
+  <div class="container">
+    <div class="row text-center">
+      <div class="col-6 col-md-3 stat-item"><div class="stat-num">4+</div><div class="stat-label">Premium Brands</div></div>
+      <div class="col-6 col-md-3 stat-item"><div class="stat-num">200+</div><div class="stat-label">Products</div></div>
+      <div class="col-6 col-md-3 stat-item"><div class="stat-num">15k+</div><div class="stat-label">Happy Customers</div></div>
+      <div class="col-6 col-md-3 stat-item"><div class="stat-num">25+</div><div class="stat-label">Years Experience</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="section-pad bg-light-custom">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="section-eyebrow">Our Values</p>
+      <h2 class="section-title">What Drives Us</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3 reveal">
+        <div class="location-card text-center">
+          <div class="location-icon"><i class="bi bi-gem"></i></div>
+          <h5 style="font-family:'Playfair Display',serif;font-weight:700;margin-bottom:10px">Quality First</h5>
+          <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.7">Every product is hand-picked and quality-checked before it reaches your home.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal">
+        <div class="location-card text-center">
+          <div class="location-icon"><i class="bi bi-people"></i></div>
+          <h5 style="font-family:'Playfair Display',serif;font-weight:700;margin-bottom:10px">Customer First</h5>
+          <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.7">Our team of experts is always ready to guide you to the perfect furniture choice.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal">
+        <div class="location-card text-center">
+          <div class="location-icon"><i class="bi bi-leaf"></i></div>
+          <h5 style="font-family:'Playfair Display',serif;font-weight:700;margin-bottom:10px">Sustainability</h5>
+          <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.7">We prioritize eco-friendly materials and sustainable manufacturing processes.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal">
+        <div class="location-card text-center">
+          <div class="location-icon"><i class="bi bi-lightbulb"></i></div>
+          <h5 style="font-family:'Playfair Display',serif;font-weight:700;margin-bottom:10px">Innovation</h5>
+          <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.7">Constantly evolving with new designs, materials, and smart furniture solutions.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="d-flex align-items-center gap-2 mb-3">
+          <div class="logo-icon"><i class="bi bi-house-heart-fill"></i></div>
+          <div><div class="brand-name">DURABLE</div><div class="brand-sub">Furnitures</div></div>
+        </div>
+        <p class="footer-text">Premium furniture experience with trusted Pakistani brands. Making every home beautiful since 1999.</p>
+      </div>
+      <div class="col-6 col-lg-2">
+        <p class="footer-heading">Pages</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="brands.html">All Brands</a></li><li><a href="compare.html">Compare</a></li><li><a href="faq.html">FAQ</a></li><li><a href="location.html">Locations</a></li><li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <p class="footer-heading">Brands</p>
+        <ul class="footer-links">
+          <li><a href="brand-durian.html">Durian</a></li><li><a href="brand-godrej.html">Godrej</a></li><li><a href="brand-nilkamal.html">Nilkamal</a></li><li><a href="brand-hometown.html">HomeTown</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <p class="footer-heading">Contact</p>
+        <p class="footer-text"><i class="bi bi-geo-alt me-2" style="color:var(--accent)"></i>14, Furniture Market, Karachi – 75600</p>
+        <p class="footer-text"><i class="bi bi-telephone me-2" style="color:var(--accent)"></i>+92 300 1234567</p>
+        <p class="footer-text"><i class="bi bi-envelope me-2" style="color:var(--accent)"></i>hello@durablefurnitures.in</p>
+      </div>
+    </div>
+    <hr class="footer-hr" /><div class="footer-bottom text-center">© 2024 Durable Furnitures. All rights reserved.</div>
+  </div>
+</footer>
+
+<!-- CART SIDEBAR -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<div class="cart-sidebar" id="cartSidebar">
+  <div class="cart-header"><h5><i class="bi bi-bag me-2"></i>Shopping Cart</h5><button class="cart-close" id="cartClose"><i class="bi bi-x-lg"></i></button></div>
+  <div class="cart-body" id="cartBody"></div>
+  <div class="cart-footer" id="cartFooter" style="display:none">
+    <div class="cart-total"><span class="cart-total-label">Total</span><span class="cart-total-amount" id="cartTotal">Rs.0</span></div>
+    <button class="btn-checkout" onclick="showToast('🎉 Order placed! We will contact you soon.')">Proceed to Checkout</button>
+  </div>
+</div>
+<div class="custom-toast" id="toast"><i class="bi bi-check-circle-fill me-2"></i><span id="toastMsg"></span></div>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>

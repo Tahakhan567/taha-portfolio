@@ -1,0 +1,157 @@
+/* ---------- Themes ---------- */
+/* Candy: playful, pink + violet, rounded */
+:root, [data-theme="candy"] {
+  --bg:#fde8f4; --bg2:#eedcff; --ink:#3b1a40; --muted:#946a9c; --card:#ffffff; --field:#faeef6; --line:#f6e3f0;
+  --accent:#d63f9a; --accent-hover:#b92f82; --accent-ink:#ffffff; --soft:#f7cde6;
+  --shadow:rgba(150,40,110,.16); --glow:none;
+  --font:'Fredoka', system-ui, sans-serif; --r:26px; --r-sm:16px; --scheme:light;
+}
+/* Forest: deep green, dark */
+[data-theme="forest"] {
+  --bg:#0e1912; --bg2:#14261b; --ink:#e3f2e8; --muted:#7fa38c; --card:#172a1f; --field:#1f3828; --line:#223d2c;
+  --accent:#4ade80; --accent-hover:#34c76a; --accent-ink:#06210f; --soft:#25452f;
+  --shadow:rgba(0,0,0,.5); --glow:none;
+  --font:'Bricolage Grotesque', system-ui, sans-serif; --r:16px; --r-sm:12px; --scheme:dark;
+}
+/* Neon: black + cyan glow, sharp corners */
+[data-theme="neon"] {
+  --bg:#07070f; --bg2:#12081f; --ink:#e6f7ff; --muted:#7c88a8; --card:#101022; --field:#181832; --line:#23234a;
+  --accent:#00e5ff; --accent-hover:#5cf0ff; --accent-ink:#00131a; --soft:#1a2a4a;
+  --shadow:rgba(0,229,255,.12); --glow:0 0 16px rgba(0,229,255,.55);
+  --font:'Space Grotesk', system-ui, sans-serif; --r:6px; --r-sm:4px; --scheme:dark;
+}
+/* Mono: black and white, editorial */
+[data-theme="mono"] {
+  --bg:#f2f2f2; --bg2:#e4e4e4; --ink:#111111; --muted:#777777; --card:#ffffff; --field:#f1f1f1; --line:#e6e6e6;
+  --accent:#111111; --accent-hover:#333333; --accent-ink:#ffffff; --soft:#d9d9d9;
+  --shadow:rgba(0,0,0,.10); --glow:none;
+  --font:'DM Sans', system-ui, sans-serif; --r:10px; --r-sm:8px; --scheme:light;
+}
+:root { --high:#e0524e; --med:#f2b544; --low:#4fae84; --ease:cubic-bezier(.22,.9,.3,1); }
+
+/* ---------- Base ---------- */
+body {
+  font-family:var(--font); color-scheme:var(--scheme);
+  background:linear-gradient(160deg, var(--bg) 0%, var(--bg2) 100%) fixed;
+  color:var(--ink); min-height:100vh;
+  transition:background-color .5s, color .4s;
+}
+h1, .task .text, .btn, .form-control, .form-select { transition-property:color, background-color, border-color, box-shadow, transform; }
+.app { max-width:640px; margin:0 auto; padding:2.5rem 1rem 4rem; }
+h1 { font-weight:800; font-size:clamp(2rem,6vw,2.8rem); letter-spacing:-.02em; }
+.sub { color:var(--muted); transition:color .4s; }
+
+/* Theme-aware surfaces fade smoothly when theme changes */
+.panel, .form-control, .form-select, .task, .icon-btn, .filters .btn, .progress, .btn-clear {
+  transition:background-color .4s, color .4s, border-color .4s, box-shadow .4s, transform .2s var(--ease);
+}
+.panel { background:var(--card); border-radius:var(--r); box-shadow:0 10px 30px var(--shadow); }
+
+/* ---------- Theme picker ---------- */
+.themes { display:flex; gap:.5rem; padding-top:.4rem; }
+.swatch {
+  width:26px; height:26px; border-radius:50%; border:3px solid var(--card); background:var(--c);
+  box-shadow:0 0 0 2px transparent, 0 3px 8px var(--shadow); padding:0; cursor:pointer;
+  transition:transform .25s var(--ease), box-shadow .25s;
+}
+.swatch:hover { transform:scale(1.18) translateY(-2px); }
+.swatch.on { box-shadow:0 0 0 2px var(--c), 0 3px 8px var(--shadow); transform:scale(1.1); }
+
+/* ---------- Progress ---------- */
+.progress { height:9px; background:var(--soft); border-radius:99px; overflow:hidden; }
+.progress-bar { background:var(--accent); border-radius:99px; box-shadow:var(--glow); transition:width .6s var(--ease), background-color .4s; }
+
+/* ---------- Form ---------- */
+.form-control, .form-select {
+  border:2px solid transparent; background-color:var(--field); color:var(--ink);
+  border-radius:var(--r-sm); padding:.7rem 1rem;
+}
+.form-control::placeholder { color:var(--muted); }
+.form-control:focus, .form-select:focus {
+  border-color:var(--accent); box-shadow:0 0 0 4px color-mix(in srgb, var(--accent) 18%, transparent);
+  background-color:var(--card); color:var(--ink);
+}
+.form-select option { background:var(--card); color:var(--ink); }
+.btn-add {
+  background:var(--accent); color:var(--accent-ink); border-radius:var(--r-sm); font-weight:600; padding:.7rem 1.2rem;
+  transition:background-color .3s, transform .2s var(--ease), box-shadow .3s;
+}
+.btn-add:hover { background:var(--accent-hover); color:var(--accent-ink); transform:translateY(-2px); box-shadow:0 8px 18px color-mix(in srgb, var(--accent) 40%, transparent), var(--glow); }
+.btn-add:active { transform:scale(.96); }
+.btn-add i { display:inline-block; transition:transform .35s var(--ease); }
+.btn-add:hover i { transform:rotate(90deg); }
+
+/* ---------- Filters ---------- */
+.filters .btn { border:0; color:var(--muted); border-radius:99px !important; font-weight:600; padding:.35rem 1rem; }
+.filters .btn:hover { color:var(--ink); }
+.filters .btn.active { background:var(--accent); color:var(--accent-ink); box-shadow:var(--glow); }
+.btn-clear { color:var(--muted); border:0; border-radius:10px; }
+.btn-clear:hover { color:var(--high); background:color-mix(in srgb, var(--high) 12%, transparent); }
+.btn-clear:active { transform:scale(.95); }
+
+/* ---------- Tasks ---------- */
+.list-panel { overflow:hidden; }
+.task { transition:background-color .4s, border-color .4s, transform .2s var(--ease); }
+.task {
+  display:flex; align-items:center; gap:.85rem; padding:.9rem 1rem;
+  border-left:5px solid var(--low); border-bottom:1px solid var(--line); background:var(--card);
+  max-height:120px; transform-origin:left center;
+}
+.task:last-child { border-bottom:0; }
+.task.high { border-left-color:var(--high); }
+.task.medium { border-left-color:var(--med); }
+.task:hover { background:color-mix(in srgb, var(--accent) 5%, var(--card)); transform:translateX(3px); }
+
+.task .form-check-input {
+  width:1.4rem; height:1.4rem; margin:0; cursor:pointer; border-width:2px;
+  background-color:var(--field); border-color:var(--muted);
+  transition:background-color .25s, border-color .25s, transform .25s var(--ease);
+}
+.task .form-check-input:hover { transform:scale(1.12); }
+.task .form-check-input:checked { background-color:var(--accent); border-color:var(--accent); transform:scale(1.12); }
+.task .form-check-input:focus { box-shadow:0 0 0 4px color-mix(in srgb, var(--accent) 22%, transparent); }
+
+.task .text {
+  flex:1; word-break:break-word; cursor:text; transition:color .35s, opacity .35s;
+  background:linear-gradient(currentColor,currentColor) no-repeat 0 58%/0% 2px;
+  transition:background-size .4s var(--ease), color .35s, opacity .35s;
+}
+.task.done .text { color:var(--muted); opacity:.75; background-size:100% 2px; }
+.task .edit-input { flex:1; padding:.3rem .6rem; }
+
+.icon-btn { border:0; background:transparent; color:var(--muted); font-size:1.1rem; padding:.3rem .45rem; border-radius:8px; opacity:.6; }
+.task:hover .icon-btn { opacity:1; }
+.icon-btn:hover { background:var(--field); color:var(--ink); transform:scale(1.15); }
+.icon-btn.del:hover { color:var(--high); transform:scale(1.15) rotate(90deg); }
+.icon-btn:active { transform:scale(.9); }
+
+/* ---------- Empty state ---------- */
+.empty { text-align:center; padding:2.5rem 1rem; color:var(--muted); }
+.empty i { display:inline-block; font-size:2.4rem; color:var(--accent); animation:float 3s ease-in-out infinite; }
+
+/* ---------- Animations ---------- */
+@keyframes rise { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:none; } }
+.rise { animation:rise .6s var(--ease) both; animation-delay:var(--d,0ms); }
+
+@keyframes taskIn {
+  from { opacity:0; transform:translateX(-24px) scale(.97); max-height:0; padding-top:0; padding-bottom:0; }
+  to   { opacity:1; transform:none; max-height:120px; }
+}
+@keyframes flash { from { background:color-mix(in srgb, var(--accent) 22%, var(--card)); } to { background:var(--card); } }
+.task.enter { animation:taskIn .45s var(--ease) both; animation-delay:calc(var(--i,0) * 45ms); }
+.task.enter.fresh { animation:taskIn .45s var(--ease) both, flash 1.2s ease-out; }
+
+@keyframes taskOut {
+  to { opacity:0; transform:translateX(40px) scale(.96); max-height:0; padding-top:0; padding-bottom:0; border-bottom-width:0; }
+}
+.task.removing { animation:taskOut .35s ease-in forwards; pointer-events:none; }
+
+@keyframes float { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-8px); } }
+@keyframes shake { 0%,100% { transform:none; } 25% { transform:translateX(-6px); } 75% { transform:translateX(6px); } }
+.shake { animation:shake .3s; }
+
+:focus-visible { outline:3px solid var(--med); outline-offset:2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration:.01ms !important; animation-delay:0ms !important; transition-duration:.01ms !important; }
+}

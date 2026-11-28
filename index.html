@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>M. Taha Khan | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="glow" id="glow"></div>
+<nav id="nav">
+  <a href="#home" class="logo">Taha<span>.</span>Khan</a>
+  <button class="burger" id="burger" aria-label="Menu">&#9776;</button>
+  <ul id="menu">
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<main>
+<section id="home">
+  <p class="hello">Hi, my name is</p>
+  <h1 id="name" aria-label="M. Taha Khan"></h1>
+  <p class="role">I build <b id="typed"></b><span class="caret"></span></p>
+  <div class="cta">
+    <a class="btn fill" href="#projects">See my work</a>
+    <a class="btn line" href="#contact">Get in touch</a>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="reveal">About me</h2>
+  <div class="about reveal">
+    <div>
+      <p>I’m M. Taha Khan, a developer who enjoys turning ideas into clean, fast and friendly websites. I work with HTML, CSS and JavaScript, and I care about the small details: smooth transitions, readable text and layouts that work on every screen.</p>
+      <p>I’m studying a <b>3-year Diploma at Aptech Learning</b>, where I’m building a strong base in web development, programming and office tools. I’m always learning something new, and I like building projects that solve real problems for real people.</p>
+      <a class="edu-link" href="#education"><span class="ico">&#127891;</span> Aptech Learning &middot; 3-Year Diploma <span class="arr">&rarr;</span></a>
+    </div>
+    <div class="facts">
+      <div><strong data-count="15">0</strong><span>Projects built</span></div>
+      <div><strong data-count="3">0</strong><span>Years of learning</span></div>
+      <div><strong data-count="100">0</strong><span>Percent effort, every time</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <h2 class="reveal">Education</h2>
+  <div class="timeline reveal">
+    <article class="edu">
+      <span class="dot"></span>
+      <div class="edu-top"><span class="edu-badge">3 Years</span><span class="edu-place">Aptech Learning</span></div>
+      <h3>3-Year Diploma</h3>
+      <p>A three-year diploma programme where I learn how to design, code and publish real websites, and how to use professional office software for everyday work.</p>
+      <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span><span>PHP</span><span>XML</span><span>JSON</span><span>MS Office</span><span>Advanced Excel</span><span>PowerPoint</span></div>
+    </article>
+    <article class="edu next">
+      <span class="dot"></span>
+      <div class="edu-top"><span class="edu-place">What’s next</span></div>
+      <h3>Always learning</h3>
+      <p>New tools, new projects and new skills, one step at a time.</p>
+    </article>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="reveal">What I work with</h2>
+  <div class="skills reveal">
+    <div class="skill"><div class="top"><span>HTML</span><span>90%</span></div><div class="bar"><i data-w="90"></i></div></div>
+    <div class="skill"><div class="top"><span>CSS</span><span>85%</span></div><div class="bar"><i data-w="85"></i></div></div>
+    <div class="skill"><div class="top"><span>JavaScript</span><span>75%</span></div><div class="bar"><i data-w="75"></i></div></div>
+    <div class="skill"><div class="top"><span>JSON</span><span>80%</span></div><div class="bar"><i data-w="80"></i></div></div>
+    <div class="skill"><div class="top"><span>Bootstrap</span><span>80%</span></div><div class="bar"><i data-w="80"></i></div></div>
+    <div class="skill"><div class="top"><span>XML</span><span>70%</span></div><div class="bar"><i data-w="70"></i></div></div>
+    <div class="skill"><div class="top"><span>PHP</span><span>65%</span></div><div class="bar"><i data-w="65"></i></div></div>
+    <div class="skill"><div class="top"><span>MS Office</span><span>90%</span></div><div class="bar"><i data-w="90"></i></div></div>
+    <div class="skill"><div class="top"><span>Advanced Excel</span><span>85%</span></div><div class="bar"><i data-w="85"></i></div></div>
+    <div class="skill"><div class="top"><span>PowerPoint</span><span>85%</span></div><div class="bar"><i data-w="85"></i></div></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="reveal">Selected projects</h2>
+  <div class="projects">
+    <article class="card reveal" data-id="furniture">
+      <label class="thumb has"><input type="file" accept="image/*"><img src="images/durable-home.jpg" alt="Durable Furnitures home page"><span>Click to add project image</span></label>
+      <span class="tag">Website</span><span class="tag">HTML</span><span class="tag">CSS</span>
+      <h3>Durable Furnitures</h3><p>A furniture shop website with product sections, clear pricing and a simple way to contact the seller.</p>
+      <div class="links"><a class="more" href="projects/durable_furnitures/index.html" target="_blank" rel="noopener">Visit website</a><button type="button" class="setlink">Set link</button></div>
+      <input class="linkin" type="url" placeholder="https://your-project-link.com" aria-label="Project link" hidden>
+    </article>
+    <article class="card reveal" data-id="todo">
+      <label class="thumb has"><input type="file" accept="image/*"><img src="images/todo-app.jpg" alt="To-do app screenshot"><span>Click to add project image</span></label>
+      <span class="tag">JavaScript</span><span class="tag">Bootstrap</span>
+      <h3>To-do app</h3><p>Add, finish and remove tasks with a clean interface and instant feedback.</p>
+      <div class="links"><a class="more" href="projects/todo-app/index.html" target="_blank" rel="noopener">Visit project</a><button type="button" class="setlink">Set link</button></div>
+      <input class="linkin" type="url" placeholder="https://your-project-link.com" aria-label="Project link" hidden>
+    </article>
+    <article class="card reveal" data-id="salon">
+      <label class="thumb"><input type="file" accept="image/*"><img src="images/salon.jpg" alt=""><span>Click to add project image</span></label>
+      <span class="tag">Website</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span>
+      <h3>Elegance Salon</h3><p>A salon website showing services, a photo gallery and an easy way to book an appointment.</p>
+      <div class="links"><a class="more" href="#" target="_blank" rel="noopener">Visit website</a></div>
+      <input class="linkin" type="url" placeholder="https://your-project-link.com" aria-label="Project link" hidden>
+    </article>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="reveal">Let’s work together</h2>
+  <form class="reveal" id="form" novalidate>
+    <input id="fname" type="text" placeholder="Your name" aria-label="Your name" required>
+    <input id="femail" type="email" placeholder="Your email" aria-label="Your email" required>
+    <textarea id="fmsg" placeholder="Your message" aria-label="Your message" required></textarea>
+    <button class="btn fill" type="submit">Send message</button>
+    <p class="msg" id="msg" role="status"></p>
+  </form>
+  <div class="social reveal">
+    <a href="#" aria-label="GitHub">GitHub</a>
+    <a href="#" aria-label="LinkedIn">LinkedIn</a>
+    <a href="#" aria-label="Instagram">Instagram</a>
+  </div>
+</section>
+</main>
+
+<footer>&copy; <span id="yr"></span> M. Taha Khan. All rights reserved.</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

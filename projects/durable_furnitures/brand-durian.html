@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Durian – Durable Furnitures</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav id="mainNav" class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2 text-decoration-none" href="index.html">
+      <div class="logo-icon"><i class="bi bi-house-heart-fill"></i></div>
+      <div>
+        <div class="brand-name">DURABLE</div>
+        <div class="brand-sub">Furnitures</div>
+      </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="brands.html" role="button" data-bs-toggle="dropdown">Brands</a>
+          <ul class="dropdown-menu brand-dropdown">
+            <li>
+              <a class="dropdown-item brand-item" href="./brand-durian.html">
+                <span class="brand-icon-wrap durian-icon">
+                  <i class="bi bi-gem"></i>
+                </span>
+                <span class="brand-item-info">
+                  <span class="brand-item-name">Durian</span>
+                  <span class="brand-item-tag">Luxury Furniture</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item brand-item" href="./brand-godrej.html">
+                <span class="brand-icon-wrap godrej-icon">
+                  <i class="bi bi-shield-fill-check"></i>
+                </span>
+                <span class="brand-item-info">
+                  <span class="brand-item-name">Godrej</span>
+                  <span class="brand-item-tag">Trusted Since 1897</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item brand-item" href="./brand-nilkamal.html">
+                <span class="brand-icon-wrap nilkamal-icon">
+                  <i class="bi bi-boxes"></i>
+                </span>
+                <span class="brand-item-info">
+                  <span class="brand-item-name">Nilkamal</span>
+                  <span class="brand-item-tag">Value for Money</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item brand-item" href="./brand-hometown.html">
+                <span class="brand-icon-wrap hometown-icon">
+                  <i class="bi bi-house-heart-fill"></i>
+                </span>
+                <span class="brand-item-info">
+                  <span class="brand-item-name">HomeTown</span>
+                  <span class="brand-item-tag">Home Essentials</span>
+                </span>
+              </a>
+            </li>
+            <li><hr class="dropdown-divider my-1" /></li>
+            <li>
+              <a class="dropdown-item brand-item all-brands-item" href="brands.html">
+                <span class="brand-icon-wrap all-icon">
+                  <i class="bi bi-grid-3x3-gap-fill"></i>
+                </span>
+                <span class="brand-item-info">
+                  <span class="brand-item-name">All Brands</span>
+                  <span class="brand-item-tag">View complete catalog</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="compare.html">Compare</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="contact.html" role="button" data-bs-toggle="dropdown">Contact</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="faq.html"><i class="bi bi-patch-question-fill me-2" style="color:#f59e0b"></i>FAQ</a></li>
+            <li><a class="dropdown-item" href="location.html"><i class="bi bi-geo-alt-fill me-2" style="color:#ef4444"></i>Locations</a></li>
+            <li><hr class="dropdown-divider" /></li>
+            <li><a class="dropdown-item" href="contact.html"><i class="bi bi-envelope-fill me-2" style="color:#3b82f6"></i>Contact Us</a></li>
+          </ul>
+        </li>
+        <li class="nav-item ms-2">
+          <button class="nav-link cart-nav-btn border-0" id="cartBtn">
+            <i class="bi bi-bag"></i> Cart
+            <span class="cart-badge" id="cartBadge">0</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- BRAND HERO -->
+<div class="brand-hero-bar durian-bg text-white text-center">
+  <div class="container">
+    <nav aria-label="breadcrumb" class="mb-3"><ol class="breadcrumb justify-content-center" style="--bs-breadcrumb-divider-color:rgba(255,255,255,0.4)"><li class="breadcrumb-item"><a href="index.html" style="color:rgba(255,255,255,0.7);text-decoration:none">Home</a></li><li class="breadcrumb-item"><a href="brands.html" style="color:rgba(255,255,255,0.7);text-decoration:none">Brands</a></li><li class="breadcrumb-item active text-white">Durian</li></ol></nav>
+    <div class="brand-logo-circle mx-auto mb-3" style="background:rgba(255,255,255,0.15);color:#fff;width:80px;height:80px;font-size:2rem"><i class="bi bi-gem"></i></div>
+    <h1 style="font-family:'Playfair Display',serif;font-size:3rem;font-weight:900">Durian Furniture</h1>
+    <p style="color:rgba(255,255,255,0.75);font-size:1rem;max-width:500px;margin:8px auto 0">India's #1 Premium Furniture Brand — Luxury crafted for discerning homes.</p>
+  </div>
+</div>
+
+<!-- BRAND INFO -->
+<section class="section-pad bg-light-custom">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 reveal">
+        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=700&q=80" class="w-100 rounded-4" style="height:360px;object-fit:cover" alt="Durian" />
+      </div>
+      <div class="col-lg-6 reveal">
+        <p class="section-eyebrow" style="color:#e74c3c">About Durian</p>
+        <h2 class="section-title">Luxury at Its Finest</h2>
+        <p class="section-text">Durian is synonymous with luxury furniture in India. Established in 1984, they specialize in high-end leather sofas, premium bedroom sets, and elegant living room collections crafted with imported materials.</p>
+        <p class="section-text">With 70+ exclusive showrooms across India and their signature craftsmanship, Durian stands for lasting elegance and uncompromised quality.</p>
+        <div class="d-flex flex-wrap gap-2 mt-3">
+          <span class="feature-pill"><i class="bi bi-gem" style="color:#e74c3c"></i>Premium Leather</span>
+          <span class="feature-pill"><i class="bi bi-patch-check" style="color:#e74c3c"></i>10-Year Warranty</span>
+          <span class="feature-pill"><i class="bi bi-truck" style="color:#e74c3c"></i>Free Delivery</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DURIAN PRODUCTS -->
+<section class="section-pad">
+  <div class="container">
+    <div class="text-center mb-4">
+      <p class="section-eyebrow" style="color:#e74c3c">Durian Collection</p>
+      <h2 class="section-title">Durian Products</h2>
+    </div>
+    <div class="d-flex flex-wrap justify-content-center gap-2 mb-5">
+      <button class="cat-filter-btn active" data-cat="all" onclick="filterCategory('all')">All</button>
+      <button class="cat-filter-btn" data-cat="sofa" onclick="filterCategory('sofa')">Sofas</button>
+      <button class="cat-filter-btn" data-cat="bed" onclick="filterCategory('bed')">Bedroom</button>
+      <button class="cat-filter-btn" data-cat="dining" onclick="filterCategory('dining')">Dining</button>
+      <button class="cat-filter-btn" data-cat="storage" onclick="filterCategory('storage')">Storage</button>
+    </div>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-3 product-card-wrap reveal" data-brand="Durian" data-category="sofa">
+        <div class="product-card">
+          <div class="product-img-wrap"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=500&q=80" class="product-img" alt="" /><span class="brand-badge durian-badge">Durian</span></div>
+          <div class="product-body">
+            <h5 class="product-name">Luxe L-Shape Sofa</h5>
+            <p class="product-summary">Premium leather, 5-seater, mahogany frame</p>
+            <div class="d-flex align-items-center justify-content-between mt-3">
+              <div><span class="product-price">Rs.35,999</span><span class="product-original-price">Rs.43,999</span></div>
+              <div class="d-flex gap-2">
+                <button class="btn-icon" onclick="addToCompare('Durian','Luxe L-Shape Sofa','Rs.35,999','Leather','Sofa')" title="Compare"><i class="bi bi-bar-chart-line"></i></button>
+                <button class="btn-cart" onclick="addToCart('Durian','Luxe L-Shape Sofa','Rs.35,999','durian-badge')"><i class="bi bi-bag-plus me-1"></i>Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 product-card-wrap reveal" data-brand="Durian" data-category="sofa">
+        <div class="product-card">
+          <div class="product-img-wrap"><img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?w=500&q=80" class="product-img" alt="" /><span class="brand-badge durian-badge">Durian</span></div>
+          <div class="product-body">
+            <h5 class="product-name">Imperial 2-Seater</h5>
+            <p class="product-summary">Italian leather, solid wood base, gold accents</p>
+            <div class="d-flex align-items-center justify-content-between mt-3">
+              <div><span class="product-price">Rs.62,000</span><span class="product-original-price">Rs.30,999</span></div>
+              <div class="d-flex gap-2">
+                <button class="btn-icon" onclick="addToCompare('Durian','Imperial 2-Seater','Rs.62,000','Italian Leather','Sofa')" title="Compare"><i class="bi bi-bar-chart-line"></i></button>
+                <button class="btn-cart" onclick="addToCart('Durian','Imperial 2-Seater','Rs.62,000','durian-badge')"><i class="bi bi-bag-plus me-1"></i>Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 product-card-wrap reveal" data-brand="Durian" data-category="bed">
+        <div class="product-card">
+          <div class="product-img-wrap"><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=500&q=80" class="product-img" alt="" /><span class="brand-badge durian-badge">Durian</span></div>
+          <div class="product-body">
+            <h5 class="product-name">Royale Queen Bed</h5>
+            <p class="product-summary">Solid rosewood, tufted headboard, luxury finish</p>
+            <div class="d-flex align-items-center justify-content-between mt-3">
+              <div><span class="product-price">Rs.74,500</span><span class="product-original-price">Rs.37,999</span></div>
+              <div class="d-flex gap-2">
+                <button class="btn-icon" onclick="addToCompare('Durian','Royale Queen Bed','Rs.74,500','Rosewood','Bed')" title="Compare"><i class="bi bi-bar-chart-line"></i></button>
+                <button class="btn-cart" onclick="addToCart('Durian','Royale Queen Bed','Rs.74,500','durian-badge')"><i class="bi bi-bag-plus me-1"></i>Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 product-card-wrap reveal" data-brand="Durian" data-category="storage">
+        <div class="product-card">
+          <div class="product-img-wrap"><img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=500&q=80" class="product-img" alt="" /><span class="brand-badge durian-badge">Durian</span></div>
+          <div class="product-body">
+            <h5 class="product-name">Heritage Wardrobe</h5>
+            <p class="product-summary">Solid teak, 6-door, hand-carved detailing</p>
+            <div class="d-flex align-items-center justify-content-between mt-3">
+              <div><span class="product-price">Rs.1,15,000</span><span class="product-original-price">Rs.1,40,000</span></div>
+              <div class="d-flex gap-2">
+                <button class="btn-icon" onclick="addToCompare('Durian','Heritage Wardrobe','Rs.1,15,000','Teak','Storage')" title="Compare"><i class="bi bi-bar-chart-line"></i></button>
+                <button class="btn-cart" onclick="addToCart('Durian','Heritage Wardrobe','Rs.1,15,000','durian-badge')"><i class="bi bi-bag-plus me-1"></i>Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 product-card-wrap reveal" data-brand="Durian" data-category="dining">
+        <div class="product-card">
+          <div class="product-img-wrap"><img src="data:image/jpeg;base64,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" class="product-img" alt="" /><span class="brand-badge durian-badge">Durian</span></div>
+          <div class="product-body">
+            <h5 class="product-name">Grand 8-Seater Dining</h5>
+            <p class="product-summary">Marble top, solid base, upholstered chairs</p>
+            <div class="d-flex align-items-center justify-content-between mt-3">
+              <div><span class="product-price">Rs.4,699</span><span class="product-original-price">Rs.47,999</span></div>
+              <div class="d-flex gap-2">
+                <button class="btn-icon" onclick="addToCompare('Durian','Grand 8-Seater Dining','Rs.4,699','Marble+Wood','Dining')" title="Compare"><i class="bi bi-bar-chart-line"></i></button>
+                <button class="btn-cart" onclick="addToCart('Durian','Grand 8-Seater Dining','Rs.4,699','durian-badge')"><i class="bi bi-bag-plus me-1"></i>Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3 product-card-wrap reveal" data-brand="Durian" data-category="sofa">
+        <div class="product-card">
+          <div class="product-img-wrap"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=500&q=80" class="product-img" alt="" /><span class="brand-badge durian-badge">Durian</span></div>
+          <div class="product-body">
+            <h5 class="product-name">Velvet Recliner Sofa</h5>
+            <p class="product-summary">3-seater, power recliner, velvet fabric</p>
+            <div class="d-flex align-items-center justify-content-between mt-3">
+              <div><span class="product-price">Rs.16,499</span><span class="product-original-price">Rs.1,30,000</span></div>
+              <div class="d-flex gap-2">
+                <button class="btn-icon" onclick="addToCompare('Durian','Velvet Recliner Sofa','Rs.16,499','Velvet','Sofa')" title="Compare"><i class="bi bi-bar-chart-line"></i></button>
+                <button class="btn-cart" onclick="addToCart('Durian','Velvet Recliner Sofa','Rs.16,499','durian-badge')"><i class="bi bi-bag-plus me-1"></i>Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-5 d-flex flex-wrap gap-3 justify-content-center">
+      <a href="compare.html" class="btn-primary-custom"><i class="bi bi-bar-chart-line me-2"></i>Compare Products</a>
+      <a href="brands.html" class="btn-outline-custom" style="color:var(--text-dark);border-color:var(--border)"><i class="bi bi-arrow-left me-2"></i>All Brands</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4"><div class="d-flex align-items-center gap-2 mb-3"><div class="logo-icon"><i class="bi bi-house-heart-fill"></i></div><div><div class="brand-name">DURABLE</div><div class="brand-sub">Furnitures</div></div></div><p class="footer-text">Premium furniture experience with trusted Pakistani brands. Making every home beautiful since 1999.</p></div>
+      <div class="col-6 col-lg-2"><p class="footer-heading">Pages</p><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="brands.html">All Brands</a></li><li><a href="compare.html">Compare</a></li><li><a href="faq.html">FAQ</a></li><li><a href="location.html">Locations</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="col-6 col-lg-2"><p class="footer-heading">Brands</p><ul class="footer-links"><li><a href="brand-durian.html">Durian</a></li><li><a href="brand-godrej.html">Godrej</a></li><li><a href="brand-nilkamal.html">Nilkamal</a></li><li><a href="brand-hometown.html">HomeTown</a></li></ul></div>
+      <div class="col-lg-4"><p class="footer-heading">Contact</p><p class="footer-text"><i class="bi bi-geo-alt me-2" style="color:var(--accent)"></i>14, Furniture Market, Karachi – 75600</p><p class="footer-text"><i class="bi bi-telephone me-2" style="color:var(--accent)"></i>+92 300 1234567</p><p class="footer-text"><i class="bi bi-envelope me-2" style="color:var(--accent)"></i>hello@durablefurnitures.in</p></div>
+    </div>
+    <hr class="footer-hr" /><div class="footer-bottom text-center">© 2024 Durable Furnitures. All rights reserved.</div>
+  </div>
+</footer>
+
+<div class="cart-overlay" id="cartOverlay"></div>
+<div class="cart-sidebar" id="cartSidebar">
+  <div class="cart-header"><h5><i class="bi bi-bag me-2"></i>Shopping Cart</h5><button class="cart-close" id="cartClose"><i class="bi bi-x-lg"></i></button></div>
+  <div class="cart-body" id="cartBody"></div>
+  <div class="cart-footer" id="cartFooter" style="display:none"><div class="cart-total"><span class="cart-total-label">Total</span><span class="cart-total-amount" id="cartTotal">Rs.0</span></div><button class="btn-checkout" onclick="showToast('🎉 Order placed!')">Proceed to Checkout</button></div>
+</div>
+<div class="custom-toast" id="toast"><i class="bi bi-check-circle-fill me-2"></i><span id="toastMsg"></span></div>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
